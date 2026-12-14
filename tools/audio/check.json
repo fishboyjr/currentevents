@@ -110,7 +110,12 @@
    "wer": 0.419,
    "heard": "Sports. Who was named MVP of the 2026 NBA Finals after scoring 45 points in the last game?",
    "text": "Sports. Who was named MVP of the 2026 NBA Finals after scoring 45 points in the last game? A: OG Anunoby. B: Jalen Brunson. C: Victor Wembanyama. D: Karl-Anthony Towns."
+  },
+  "4d4377c4": {
+   "wer": 0.353,
+   "heard": "Besides strong winds high in the sky, what kind of dust blowing across the Atlantic helped keep the 2026 hurricane season quiet?",
+   "text": "Disasters. Besides strong winds high in the sky, what kind of dust blowing across the Atlantic helped keep the 2026 hurricane season quiet? A: Pollen. B: Moon dust. C: Volcanic ash. D: Saharan dust."
   }
  },
- "checked": 381
+ "checked": 403
 }
