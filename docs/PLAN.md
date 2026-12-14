@@ -73,3 +73,12 @@ Tournaments show a picture with each question. Version 1 would show a category b
 6. **Timer:** 15 seconds (official, recommended) or 30 seconds (as in your other apps)?
 7. **Hard topics.** Disasters, Obituaries and world government include deaths, wars and violence. Keep them all, as tournaments do, with calm, non-graphic wording (recommended)? Or leave some out?
 8. **Wager Round for Elementary kids:** Middle level only (recommended, matches the rules), or also let Elementary kids try it?
+
+
+## Decisions (from the parent's answers)
+
+1. Questions: an original 2026 question bank, written and cited here (A).
+2. Mascot: Orbit the Globe (C). 3. Colors: Cocoa & Sky (C). 4. Icon: the newspaper (1).
+5. Ranks: the newsroom ladder: Cub Reporter, Reporter, Star Reporter, Editor, Editor-in-Chief.
+6. Timer: 15 seconds. 7. Hard news: kept, in calm, non-graphic words.
+8. Both the Lightning Round and the Wager Round are on the home screen at every level.
