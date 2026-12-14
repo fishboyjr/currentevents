@@ -1683,4 +1683,17 @@ Q = [
  ["France","Japan","Canada","Italy"],"The show takes place in Paris.","2026 in animation"),
 ("ENT","2026-09-25","M",6,"Which studio released the animated movie Forgotten Island in September?",
  ["DreamWorks Animation","Pixar","Studio Ghibli","Aardman"],"DreamWorks also made Shrek and How to Train Your Dragon.","2026 in animation"),
+# ---- Batch 33: obituaries ----
+("OBIT","2026-04-26","E",4,"Alfred Slote, a children's author who lived in Ann Arbor, Michigan, died in April at 99. He wrote many books about space and which sport?",
+ ["Baseball","Hockey","Golf","Tennis"],"His book Finding Buck McHenry was made into a TV movie.","Alfred Slote"),
+("OBIT","2026-04-26","M",6,"Alfred Slote, who died in April, wrote a book series about a boy and his friend. What kind of friend?",
+ ["A robot","A dragon","A ghost","A talking dog"],"The series includes My Robot Buddy.","Alfred Slote"),
+("OBIT","2026-01-22","E",4,"Hudson Talbott, who died in January, wrote and drew children's books. Which animals star in his book We're Back!?",
+ ["Dinosaurs","Penguins","Cats","Horses"],"We're Back! was also made into an animated movie in 1993.",["Hudson Talbott","Deaths in January 2026"]),
+("OBIT","2026-01-10","M",6,"Jim Hartung, who died in January, won Olympic gold in 1984 in which sport?",
+ ["Gymnastics","Swimming","Boxing","Track"],"He later coached gymnastics.","Deaths in January 2026"),
+("OBIT","2026-04-14","M",6,"Steve Clark, who died in April, won three Olympic gold medals in 1964 in which sport?",
+ ["Swimming","Diving","Rowing","Cycling"],"The 1964 Summer Olympics were held in Tokyo.","Deaths in April 2026"),
+("OBIT","2026-08-27","M",6,"David Odell, who died in August, was a writer for which famous puppet TV show?",
+ ["The Muppet Show","Sesame Street","Lamb Chop's Play-Along","Puppet Playhouse"],"He also wrote the movie The Dark Crystal.","Deaths in August 2026"),
 ]
