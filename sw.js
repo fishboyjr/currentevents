@@ -1,5 +1,5 @@
 /* Offline support: cache the app files, serve from cache, refresh in the background. */
-var CACHE = "currentevents-v1";
+var CACHE = "currentevents-v2";
 var AUDIO_CACHE = "currentevents-audio";
 var FILES = [
   "./", "index.html", "css/app.css", "manifest.webmanifest",
