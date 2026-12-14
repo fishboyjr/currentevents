@@ -18,15 +18,19 @@
   var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
   function level() { var l = Store.settings().level; return LEVELS[l] ? l : "el"; }
+  /* Elementary can add the Middle questions (not Worldwide Government) for extra practice. */
+  function harder() { return !!Store.settings().harder; }
   function range() { return Store.settings().range === "nat" ? "nat" : "local"; }
   /* Worldwide Government is a Middle-and-up category; questions marked "M" are Middle only. */
   function cats() { return ORDER.filter(function (c) { return CATS[c] && (c !== "WORLD" || level() === "mid"); }); }
   function inPlay(q) {
-    if (level() === "el" && (q.lv === "M" || q.cat === "WORLD")) return false;
+    if (level() === "el" && (q.cat === "WORLD" || (q.lv === "M" && !harder()))) return false;
     if (range() === "local" && q.date > LOCAL_END) return false;
     return true;
   }
   function pool() { return QS.filter(inPlay); }
+  /* How many Middle questions "Harder questions too" adds for Elementary, in the chosen events range. */
+  function extraCount() { return QS.filter(function (q) { return q.lv === "M" && q.cat !== "WORLD" && (range() !== "local" || q.date <= LOCAL_END); }).length; }
   function shuffle(a) {
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
@@ -102,7 +106,7 @@
 
   window.Engine = {
     LEVELS: LEVELS, RANGES: RANGES, CATS: CATS, ORDER: ORDER, L: L, LOCAL_END: LOCAL_END,
-    level: level, range: range, cats: cats, pool: pool, shuffle: shuffle, freshFirst: freshFirst,
+    level: level, harder: harder, range: range, cats: cats, pool: pool, extraCount: extraCount, shuffle: shuffle, freshFirst: freshFirst,
     buildLightning: buildLightning, buildWager: buildWager, wagerPoints: wagerPoints,
     missed: missed, known: known, month: month, monthsInPlay: monthsInPlay, monthName: monthName, fmtDate: fmtDate,
     sayText: sayText, byId: function (id) { for (var i = 0; i < QS.length; i++) if (QS[i].id === id) return QS[i]; return null; }

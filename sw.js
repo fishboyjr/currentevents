@@ -1,6 +1,6 @@
 /* Offline support: app files come from the network when it is there (so updates show at once)
    and from the saved copy when offline. Recordings are saved once and played from the cache. */
-var CACHE = "currentevents-v3";
+var CACHE = "currentevents-v4";
 var AUDIO_CACHE = "currentevents-audio";
 var FILES = [
   "./", "index.html", "css/app.css", "manifest.webmanifest",

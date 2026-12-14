@@ -2,7 +2,7 @@
 (function () {
   var KEY = "agp-currentevents-v1";
   var defaults = {
-    settings: { level: "el", range: "local", timer: true, sound: true, speak: true, voice: "", rate: 0.92 },
+    settings: { level: "el", range: "local", timer: true, sound: true, speak: true, voice: "", rate: 0.92, harder: false },
     facts: {},      // question id -> { r: rightCount, w: wrongCount, last: 1|0, t: timestamp }
     rounds: []      // { t, kind: "lightning"|"wager", level, range, score, max, right, n }
   };

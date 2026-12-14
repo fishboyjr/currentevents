@@ -24,7 +24,7 @@
   function canSpeak() { return Store.settings().speak && Speak.supported(); }
   function catName(c) { return CATS[c] ? CATS[c].name : c; }
   function catBadge(c) { return '<span class="catbadge"><span aria-hidden="true">' + CATS[c].icon + "</span>" + esc(catName(c)) + "</span>"; }
-  function setLabel() { return E.LEVELS[E.level()].short + " &middot; " + E.RANGES[E.range()].name; }
+  function setLabel() { return E.LEVELS[E.level()].short + (E.level() === "el" && E.harder() ? " + harder questions" : "") + " &middot; " + E.RANGES[E.range()].name; }
   function bestFor(kind) {
     var lv = E.level(), rg = E.range();
     return Store.rounds().filter(function (x) { return x.kind === kind && x.level === lv && x.range === rg; })
@@ -587,7 +587,8 @@
     render(
       "<h1>Settings</h1>" +
       '<div class="card"><h3>Level</h3>' + seg("level", [["el", "Elementary", "Minor &amp; Elementary"], ["mid", "Middle", "Middle Division"]], E.level(), "Level") +
-        '<p class="small muted" style="margin:8px 0 0"><b>Elementary</b> plays 16-question Lightning Rounds. <b>Middle</b> plays 18-question Lightning Rounds, adds the Worldwide Government category and a few harder questions.</p>' +
+        '<p class="small muted" style="margin:8px 0 0"><b>Elementary</b> plays 16-question Lightning Rounds. <b>Middle</b> plays 18-question Lightning Rounds, adds the Worldwide Government category and harder questions.</p>' +
+        (E.level() === "el" ? '<div style="margin-top:10px">' + sw("harder", s.harder, "💪 Harder questions too", "Also practice the Middle questions (" + plural(E.extraCount(), "more question") + "). Worldwide Government stays Middle only.") + "</div>" : "") +
         '<h3 style="margin-top:14px">Events from</h3>' + seg("range", [["local", "Local", "Jan 1 &ndash; Sep 30"], ["nat", "Nationals", "All of 2026"]], E.range(), "Events from") +
         '<p class="small muted" style="margin:8px 0 0">Local tournaments ask about January 1 to September 30. The National Tournament asks about the whole year.</p></div>' +
       '<div class="card">' +
@@ -605,6 +606,7 @@
       notice !== undefined   // stay in place after a reset or Cancel
     );
     on("#speak", "change", function (e) { Store.set("speak", e.target.checked); Sound.tap(); if (!e.target.checked) Speak.stop(); });
+    on("#harder", "change", function (e) { Store.set("harder", e.target.checked); Sound.tap(); settings(""); });
     on("#timer", "change", function (e) { Store.set("timer", e.target.checked); Sound.tap(); });
     on("#sound", "change", function (e) { Store.set("sound", e.target.checked); if (e.target.checked) Sound.correct(6); });
     on("#test", "click", function () {
