@@ -11,6 +11,11 @@
    "heard": "worldwide government, who was sworn in as acting president of Venezuela after Nicolas Maduro was captured. A, Juan Guaido. B, Delsi Rodriguez. C, Maria Carina Machado. D, Diosdado Cabello.",
    "text": "Worldwide Government. Who was sworn in as acting president of Venezuela after Nicolás Maduro was captured? A: Juan Guaidó. B: Delcy Rodríguez. C: María Corina Machado. D: Diosdado Cabello."
   },
+  "179b1e29": {
+   "wer": 0.333,
+   "heard": "American government. In January, President Trump announced the U.S. would leave how many international organizations?",
+   "text": "American Government. In January, President Trump announced the U.S. would leave how many international organizations? A: 6. B: 166. C: 66. D: 16."
+  },
   "1ef9c5af": {
    "wer": 0.405,
    "heard": "In late January, a huge winter storm hit more than 30 states with snow and ice. What did news outlets call it?",
@@ -52,5 +57,5 @@
    "text": "Mystery. At the London Marathon in April, Sabastian Sawe became the first person to finish an official marathon race in under how many hours? A: One. B: Four. C: Two. D: Three."
   }
  },
- "checked": 97
+ "checked": 107
 }
