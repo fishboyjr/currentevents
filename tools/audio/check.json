@@ -21,6 +21,11 @@
    "heard": "In late January, a huge winter storm hit more than 30 states with snow and ice. What did news outlets call it?",
    "text": "Disasters. In late January, a huge winter storm hit more than 30 states with snow and ice. What did news outlets call it? A: Winter Storm Fern. B: Winter Storm Elsa. C: Storm Kristin. D: Hurricane Isaias."
   },
+  "3f292514": {
+   "wer": 0.286,
+   "heard": "mystery. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind? A. For 30,000 years B. For two thirty years C. For thirty years D. For two three million years",
+   "text": "Mystery. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind? A: 430,000 years. B: 4,300 years. C: 430 years. D: 43 million years."
+  },
   "2e73e252": {
    "wer": 0.353,
    "heard": "Sports. Which Spanish tennis star won the 2026 Australian Open to become the youngest man to win all four Grand Slam titles?",
@@ -30,6 +35,11 @@
    "wer": 0.462,
    "heard": "sports. Which American won the Olympic gold medal in women's figure skating in 2026?",
    "text": "Sports. Which American won the Olympic gold medal in women's figure skating in 2026? A: Mikaela Shiffrin. B: Chloe Kim. C: Alysa Liu. D: Breezy Johnson."
+  },
+  "07e97440": {
+   "wer": 0.455,
+   "heard": "Entertainment. Which British singer won Best New Artist at the 2026 Grammys?",
+   "text": "Entertainment. Which British singer won Best New Artist at the 2026 Grammys? A: Adele. B: Dua Lipa. C: Olivia Dean. D: Raye."
   },
   "f372c615": {
    "wer": 0.391,
@@ -61,6 +71,21 @@
    "heard": "worldwide government, who became Iran's supreme leader in March 2026.",
    "text": "Worldwide Government. Who became Iran's Supreme Leader in March 2026? A: Hassan Rouhani. B: Masoud Pezeshkian. C: Ali Larijani. D: Mojtaba Khamenei."
   },
+  "8945dd12": {
+   "wer": 0.409,
+   "heard": "How many gold medals did Team USA win at the 2026 Winter Paralympics?",
+   "text": "Sports. How many gold medals did Team USA win at the 2026 Winter Paralympics? A: 1. B: 30. C: 13. D: 3."
+  },
+  "c4374648": {
+   "wer": 0.448,
+   "heard": "Science, Space, and Medicine. Who was the commander of NASA's Artemis II mission around the moon?",
+   "text": "Science, Space and Medicine. Who was the commander of NASA's Artemis II mission around the Moon? A: Reid Wiseman. B: Mark Vande Hei. C: Scott Kelly. D: Sunita Williams."
+  },
+  "7f2ce9c3": {
+   "wer": 0.441,
+   "heard": "Entertainment. Which Pokemon game released in April focuses on Pokemon battles against other players? A. Pokemon Champions B. Pokemon Pokeopia C. Pokemon Go D. Pokemon Legends ZA",
+   "text": "Entertainment. Which Pokémon game, released in April, focuses on Pokémon battles against other players? A: Pokémon Champions. B: Pokémon Pokopia. C: Pokémon Go. D: Pokémon Legends: Z-A."
+  },
   "cae6deb3": {
    "wer": 0.462,
    "heard": "A. America's Got Talent B. American Idol C. The Masked Singer D. The Voice",
@@ -70,7 +95,22 @@
    "wer": 0.312,
    "heard": "mystery. At the London Marathon in April, Sebastian Saab became the first person to finish an official marathon race in under how many hours? A1 B4 C2 D3",
    "text": "Mystery. At the London Marathon in April, Sabastian Sawe became the first person to finish an official marathon race in under how many hours? A: One. B: Four. C: Two. D: Three."
+  },
+  "002552d8": {
+   "wer": 0.438,
+   "heard": "Sports. Which Oklahoma City Thunder guard won the NBA's Most Valuable Player award for the 2025-26 season?",
+   "text": "Sports. Which Oklahoma City Thunder guard won the NBA's Most Valuable Player award for the 2025–26 season? A: Victor Wembanyama. B: Shai Gilgeous-Alexander. C: Nikola Jokić. D: Jalen Brunson."
+  },
+  "36ae8fe9": {
+   "wer": 0.389,
+   "heard": "Which New York Knicks player tipped in the winning basket with 1.2 seconds left in Game 4 of the NBA Finals?",
+   "text": "Sports. Which New York Knicks player tipped in the winning basket with 1.2 seconds left in Game 4 of the NBA Finals? A: Karl-Anthony Towns. B: Jalen Brunson. C: Josh Hart. D: OG Anunoby."
+  },
+  "4a29f7b3": {
+   "wer": 0.419,
+   "heard": "Sports. Who was named MVP of the 2026 NBA Finals after scoring 45 points in the last game?",
+   "text": "Sports. Who was named MVP of the 2026 NBA Finals after scoring 45 points in the last game? A: OG Anunoby. B: Jalen Brunson. C: Victor Wembanyama. D: Karl-Anthony Towns."
   }
  },
- "checked": 230
+ "checked": 381
 }
