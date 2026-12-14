@@ -1501,7 +1501,7 @@ Q = [
 ("WORLD","2026-09-08","M",4,"Prince George, the son of the Prince and Princess of Wales, started at which famous school in September?",
  ["Eton College","Harvard","Hogwarts","Oxford"],"Eton is a boarding school near Windsor Castle. His father, Prince William, went there too.","2026 in the United Kingdom"),
 ("MYS","2026-10-26","M",6,"Harry Kane won the Ballon d'Or in October, the first English soccer player to win it in 25 years. What is the Ballon d'Or?",
- ["An award for the world's best soccer player","A trophy for the best team in Europe","A golden ball used in the World Cup final","A medal for the top goal scorer in England"],"Kane plays for Bayern Munich in Germany and is England's captain.","2026 in the United Kingdom"),
+ ["An award for the world's best soccer player","A trophy for the best team in Europe","A golden ball used in the World Cup final","A medal for the top goal scorer in England"],"Kane is the captain of England's national team.","2026 in the United Kingdom"),
 ("SPORT","2026-11-23","M",6,"In November, FIFA chose the United Kingdom to host which future tournament?",
  ["The 2035 Women's World Cup","The 2030 Men's World Cup","The 2028 Summer Olympics","The 2034 Men's World Cup"],"It will be the first soccer World Cup in the UK since 1966.","2026 in the United Kingdom"),
 ("WORLD","2026-10-27","M",6,"In October, King Charles began his first tour of which region as king, starting in the Bahamas?",
