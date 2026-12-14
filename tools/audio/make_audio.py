@@ -88,7 +88,12 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     only = set(sys.argv[1:])       # optional: ids to (re)record, e.g. after a failed check
     seed = int(os.environ.get("SEED", "7"))
-    todo = [(i, t) for i, t in load_items() if (i in only) or (not only and not os.path.exists(os.path.join(OUT, file_for(t))))]
+    items = load_items()
+    # Optional SHARD="k/n": record only every n-th item, starting at k, so n machines can split the work.
+    if os.environ.get("SHARD"):
+        k, n = map(int, os.environ["SHARD"].split("/"))
+        items = [it for j, it in enumerate(items) if j % n == k]
+    todo = [(i, t) for i, t in items if (i in only) or (not only and not os.path.exists(os.path.join(OUT, file_for(t))))]
     print(len(todo), "to record", flush=True)
     start = time.time()
     for n, (iid, text) in enumerate(todo, 1):
