@@ -31,6 +31,11 @@
    "heard": "sports. Which American won the Olympic gold medal in women's figure skating in 2026?",
    "text": "Sports. Which American won the Olympic gold medal in women's figure skating in 2026? A: Mikaela Shiffrin. B: Chloe Kim. C: Alysa Liu. D: Breezy Johnson."
   },
+  "f372c615": {
+   "wer": 0.391,
+   "heard": "For the first time ever, the 2026 Winter Olympics lit how many Olympic cauldrons?",
+   "text": "Sports. For the first time ever, the 2026 Winter Olympics lit how many Olympic cauldrons? A: One. B: Four. C: Two. D: Ten."
+  },
   "62d15fdf": {
    "wer": 0.32,
    "heard": "Sports Team USA set a record at the 2026 Winter Olympics by winning how many gold medals? A8 B20 C5 D12",
@@ -57,5 +62,5 @@
    "text": "Mystery. At the London Marathon in April, Sabastian Sawe became the first person to finish an official marathon race in under how many hours? A: One. B: Four. C: Two. D: Three."
   }
  },
- "checked": 118
+ "checked": 130
 }
