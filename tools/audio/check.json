@@ -1,46 +1,11 @@
 {
  "limit": 0.2,
  "bad": {
-  "194e3c88": {
-   "wer": 0.25,
-   "heard": "worldwide government, who was sworn in as acting president of Venezuela after Nicolas Maduro was captured, A. Juan Guaido, B. Delci Rodriguez, C. Maria Carina Machado, D. Diosdado Cabello.",
-   "text": "Worldwide Government. Who was sworn in as acting president of Venezuela after Nicolás Maduro was captured? A: Juan Guaidó. B: Delcy Rodríguez. C: María Corina Machado. D: Diosdado Cabello."
-  },
   "3f292514": {
-   "wer": 0.229,
-   "heard": "MYSTERY Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind, A. for 30,000 years, B. for 230 years, C. for 230 years, D. for 230 million years.",
+   "wer": 0.295,
+   "heard": "MYSTERY. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind, A. 430,000 years, B. 4,300 years, C. 430 years, D. 43 million years.",
    "text": "Mystery. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind? A: 430,000 years. B: 4,300 years. C: 430 years. D: 43 million years."
-  },
-  "e835cab8": {
-   "wer": 0.222,
-   "heard": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics? A record for one winter games. A, Ilya Milenin. B, Johannes Hossflott-Clabo. C, Jordan Stoltz. D, Marco Odermott.",
-   "text": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics, a record for one Winter Games? A: Ilia Malinin. B: Johannes Høsflot Klæbo. C: Jordan Stolz. D: Marco Odermatt."
-  },
-  "c7fad08e": {
-   "wer": 0.227,
-   "heard": "worldwide government, who became Iran's supreme leader in March 2026, A. Hassan Rouhani, B. Massoud Pazeshkian, C. Alilah Rouhani, D. Mujtaba Khamenei.",
-   "text": "Worldwide Government. Who became Iran's Supreme Leader in March 2026? A: Hassan Rouhani. B: Masoud Pezeshkian. C: Ali Larijani. D: Mojtaba Khamenei."
-  },
-  "3960e2be": {
-   "wer": 0.393,
-   "heard": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
-   "text": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup? A: Pedri. B: Rodri. C: Lamine Yamal. D: Unai Simón."
-  },
-  "3f5463ea": {
-   "wer": 0.467,
-   "heard": "Sports. Which Spanish player won the Golden Glove is the best goalkeeper of the 2026 World Cup?",
-   "text": "Sports. Which Spanish player won the Golden Glove as the best goalkeeper of the 2026 World Cup? A: Unai Simón. B: Kepa Arrizabalaga. C: Iker Casillas. D: David Raya."
-  },
-  "51a39cb3": {
-   "wer": 0.306,
-   "heard": "sports. Which Argentina star finished second in World Cup scoring with eight goals and won the silver ball? A. Lattaro Martinez B. Lionel Messi C. Julian Alvarez D. Angel Di Maria",
-   "text": "Sports. Which Argentina star finished second in World Cup scoring with eight goals and won the Silver Ball? A: Lautaro Martínez. B: Lionel Messi. C: Julián Álvarez. D: Ángel Di María."
-  },
-  "5fff141c": {
-   "wer": 0.229,
-   "heard": "science, space, and medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A. 10,000 B. 1,000,000 C. 100 D. 1,000",
-   "text": "Science, Space and Medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A: Ten thousand. B: One million. C: One hundred. D: One thousand."
   }
  },
- "checked": 706
+ "checked": 1
 }

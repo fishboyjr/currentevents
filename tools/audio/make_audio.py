@@ -43,8 +43,16 @@ ORD = ("zeroth first second third fourth fifth sixth seventh eighth ninth tenth 
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 
 
+# Numbers the voice misread; spelled out here so it says them right.
+SAY = {
+    "A: 430,000 years. B: 4,300 years. C: 430 years. D: 43 million years.":
+    "A: four hundred thirty thousand years. B: four thousand three hundred years. C: four hundred thirty years. D: forty-three million years.",
+}
+
+
 def speech_text(t):
     """Small fixes so the reader says things the way a person would."""
+    for k, v in SAY.items(): t = t.replace(k, v)
     t = t.replace("U.S.", "U S").replace("°F", " degrees Fahrenheit").replace("°C", " degrees Celsius")
     t = re.sub(r"(?<=\d)–(?=\d)", " to ", t).replace("–", " ")
     # "January 1" can come out sounding like another number; read dates as "January first".
