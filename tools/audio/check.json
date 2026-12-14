@@ -1,0 +1,56 @@
+{
+ "limit": 0.2,
+ "bad": {
+  "bb6a21f7": {
+   "wer": 0.667,
+   "heard": "What was Michigan State's highlight of the 2026 football season?",
+   "text": "Sports. What was Michigan State's highlight of the 2026 football season? A: Winning the Big Ten. B: Going undefeated. C: Beating Michigan 15–6. D: Winning the Rose Bowl."
+  },
+  "194e3c88": {
+   "wer": 0.25,
+   "heard": "worldwide government, who was sworn in as acting president of Venezuela after Nicolas Maduro was captured. A, Juan Guaido. B, Delsi Rodriguez. C, Maria Carina Machado. D, Diosdado Cabello.",
+   "text": "Worldwide Government. Who was sworn in as acting president of Venezuela after Nicolás Maduro was captured? A: Juan Guaidó. B: Delcy Rodríguez. C: María Corina Machado. D: Diosdado Cabello."
+  },
+  "1ef9c5af": {
+   "wer": 0.405,
+   "heard": "In late January, a huge winter storm hit more than 30 states with snow and ice. What did news outlets call it?",
+   "text": "Disasters. In late January, a huge winter storm hit more than 30 states with snow and ice. What did news outlets call it? A: Winter Storm Fern. B: Winter Storm Elsa. C: Storm Kristin. D: Hurricane Isaias."
+  },
+  "2e73e252": {
+   "wer": 0.353,
+   "heard": "Sports. Which Spanish tennis star won the 2026 Australian Open to become the youngest man to win all four Grand Slam titles?",
+   "text": "Sports. Which Spanish tennis star won the 2026 Australian Open to become the youngest man to win all four Grand Slam titles? A: Jannik Sinner. B: Carlos Alcaraz. C: Rafael Nadal. D: Novak Djokovic."
+  },
+  "a6a8eb1e": {
+   "wer": 0.462,
+   "heard": "sports. Which American won the Olympic gold medal in women's figure skating in 2026?",
+   "text": "Sports. Which American won the Olympic gold medal in women's figure skating in 2026? A: Mikaela Shiffrin. B: Chloe Kim. C: Alysa Liu. D: Breezy Johnson."
+  },
+  "62d15fdf": {
+   "wer": 0.32,
+   "heard": "Sports Team USA set a record at the 2026 Winter Olympics by winning how many gold medals? A8 B20 C5 D12",
+   "text": "Sports. Team USA set a record at the 2026 Winter Olympics by winning how many gold medals? A: 8. B: 20. C: 5. D: 12."
+  },
+  "e835cab8": {
+   "wer": 0.417,
+   "heard": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics, a record for one winter games?",
+   "text": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics, a record for one Winter Games? A: Ilia Malinin. B: Johannes Høsflot Klæbo. C: Jordan Stolz. D: Marco Odermatt."
+  },
+  "f75c6029": {
+   "wer": 0.476,
+   "heard": "Which country won the most medals at the 2026 Winter Olympics?",
+   "text": "Sports. Which country won the most medals at the 2026 Winter Olympics? A: Norway. B: Canada. C: Germany. D: United States."
+  },
+  "c7fad08e": {
+   "wer": 0.545,
+   "heard": "worldwide government, who became Iran's supreme leader in March 2026.",
+   "text": "Worldwide Government. Who became Iran's Supreme Leader in March 2026? A: Hassan Rouhani. B: Masoud Pezeshkian. C: Ali Larijani. D: Mojtaba Khamenei."
+  },
+  "7ac6b9f1": {
+   "wer": 0.312,
+   "heard": "mystery. At the London Marathon in April, Sebastian Saab became the first person to finish an official marathon race in under how many hours? A1 B4 C2 D3",
+   "text": "Mystery. At the London Marathon in April, Sabastian Sawe became the first person to finish an official marathon race in under how many hours? A: One. B: Four. C: Two. D: Three."
+  }
+ },
+ "checked": 97
+}
