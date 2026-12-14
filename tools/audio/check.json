@@ -25,7 +25,12 @@
    "wer": 0.393,
    "heard": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
    "text": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup? A: Pedri. B: Rodri. C: Lamine Yamal. D: Unai Simón."
+  },
+  "5fff141c": {
+   "wer": 0.229,
+   "heard": "science, space, and medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A. 10,000 B. 1,000,000 C. 100 D. 1,000",
+   "text": "Science, Space and Medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A: Ten thousand. B: One million. C: One hundred. D: One thousand."
   }
  },
- "checked": 526
+ "checked": 534
 }

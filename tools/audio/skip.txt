@@ -1,1 +1,2 @@
 3f292514  # numbers misspoken (430,000 / 4,300 / 430 / 43 million): re-record
+5fff141c  # Whisper WER 0.23 (full clip and halves)
