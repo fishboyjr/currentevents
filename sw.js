@@ -1,5 +1,6 @@
-/* Offline support: cache the app files, serve from cache, refresh in the background. */
-var CACHE = "currentevents-v2";
+/* Offline support: app files come from the network when it is there (so updates show at once)
+   and from the saved copy when offline. Recordings are saved once and played from the cache. */
+var CACHE = "currentevents-v3";
 var AUDIO_CACHE = "currentevents-audio";
 var FILES = [
   "./", "index.html", "css/app.css", "manifest.webmanifest",
@@ -8,7 +9,7 @@ var FILES = [
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"
 ];
 self.addEventListener("install", function (e) {
-  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
+  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES.map(function (f) { return new Request(f, { cache: "reload" }); })); }).then(function () { return self.skipWaiting(); }));
 });
 self.addEventListener("activate", function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
@@ -27,10 +28,10 @@ self.addEventListener("fetch", function (e) {
     }));
     return;
   }
+  // Everything else: the newest copy from the network, so an update shows at once;
+  // the saved copy when offline.
   e.respondWith(caches.open(CACHE).then(function (c) {
-    return c.match(e.request).then(function (hit) {
-      var net = fetch(e.request).then(function (res) { if (res.ok) c.put(e.request, res.clone()); return res; }).catch(function () { return hit; });
-      return hit || net;
-    });
+    return fetch(e.request, { cache: "no-cache" }).then(function (res) { if (res.ok) c.put(e.request, res.clone()); return res; })
+      .catch(function () { return c.match(e.request, { ignoreSearch: true }).then(function (hit) { return hit || Response.error(); }); });
   }));
 });

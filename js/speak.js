@@ -48,16 +48,27 @@
   var AUDIO = window.AUDIO || {};
   var player = window.Audio ? new Audio() : null;
   var blobs = {}, blobOrder = [];     // a few recent recordings kept ready to play
-  var SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=";
+  var SILENT = "data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==";   // 0.1 s of silence (an empty clip may not count as playing)
   if (player) {
     player.preload = "auto"; player.setAttribute("playsinline", "");
-    // iPhones and iPads only let a page play sound it started from a tap; "warm up" the player on the first tap.
-    var warm = function () {
-      document.removeEventListener("pointerdown", warm, true); document.removeEventListener("keydown", warm, true);
-      if (player.src) return;
-      try { player.src = SILENT; var pr = player.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+    // iPhones and iPads only let a page play sound it started from a tap; "warm up" the player
+    // and the device voice on the first tap, so a reading that starts on its own can be heard.
+    // iPads count a tap only when the finger lifts (touchend, click), not on touchdown, so listen
+    // for those too, and keep trying until the player has really played once.
+    var EVENTS = ["pointerdown", "touchend", "click", "keydown"], spoke = false, warmed = false, trying = false;
+    var warm = function (e) {
+      if (!spoke && supported() && e.type !== "pointerdown") { try { var u = new SpeechSynthesisUtterance(" "); u.volume = 0; synth.speak(u); spoke = true; } catch (x) {} }
+      if (warmed || (player.src && player.src !== SILENT)) { if (spoke || !supported()) done(); return; }
+      if (trying) return;             // one tap sends several events; let the first try finish
+      try {
+        player.src = SILENT; trying = true;
+        var pr = player.play();
+        if (pr && pr.then) pr.then(function () { trying = false; warmed = true; if (spoke || !supported()) done(); }, function () { trying = false; });
+        else warmed = true;
+      } catch (x) {}
     };
-    document.addEventListener("pointerdown", warm, true); document.addEventListener("keydown", warm, true);
+    function done() { EVENTS.forEach(function (ev) { document.removeEventListener(ev, warm, true); }); }
+    EVENTS.forEach(function (ev) { document.addEventListener(ev, warm, true); });
   }
   function useRecorded() { var v = window.Store ? Store.settings().voice : ""; return !v || v === "orbit"; }
   function recordingFor(id) { return id && AUDIO[id] && player ? "audio/" + AUDIO[id] : null; }

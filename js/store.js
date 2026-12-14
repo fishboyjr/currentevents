@@ -15,6 +15,9 @@
       mem = raw ? JSON.parse(raw) : {};
     } catch (e) { mem = {}; }
     mem.settings = Object.assign({}, defaults.settings, mem.settings || {});
+    // Version 2 added Orbit's recorded voice. A voice picked before then was a device voice
+    // (the only kind there was), so switch to Orbit once; a later choice in Settings sticks.
+    if (!mem.settings.voice2) { mem.settings.voice = ""; mem.settings.voice2 = true; }
     mem.facts = mem.facts || {};
     mem.rounds = mem.rounds || [];
     return mem;
