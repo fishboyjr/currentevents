@@ -21,16 +21,11 @@
    "heard": "worldwide government, who became Iran's supreme leader in March 2026, A. Hassan Rouhani, B. Massoud Pazeshkian, C. Alilah Rouhani, D. Mujtaba Khamenei.",
    "text": "Worldwide Government. Who became Iran's Supreme Leader in March 2026? A: Hassan Rouhani. B: Masoud Pezeshkian. C: Ali Larijani. D: Mojtaba Khamenei."
   },
-  "36ae8fe9": {
-   "wer": 0.389,
-   "heard": "Which New York Knicks player tipped in the winning basket with 1.2 seconds left in Game 4 of the NBA Finals?",
-   "text": "Sports. Which New York Knicks player tipped in the winning basket with 1.2 seconds left in Game 4 of the NBA Finals? A: Karl-Anthony Towns. B: Jalen Brunson. C: Josh Hart. D: OG Anunoby."
-  },
   "3960e2be": {
    "wer": 0.393,
    "heard": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
    "text": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup? A: Pedri. B: Rodri. C: Lamine Yamal. D: Unai Simón."
   }
  },
- "checked": 24
+ "checked": 447
 }
