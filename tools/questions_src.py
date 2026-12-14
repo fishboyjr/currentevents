@@ -1480,4 +1480,17 @@ Q = [
  ["Two-thirds","All of them","Half","One-quarter"],"The Liberal Democratic Party won 316 of 465 seats.","2026 in Japan"),
 ("WORLD","2026-02","M",6,"In 2026, the Brit Awards for music were held outside which city for the first time?",
  ["London","Paris","Dublin","Edinburgh"],"The awards were held in Manchester.","2026 in the United Kingdom"),
+# ---- Batch 24: Paralympics ----
+("SPORT","2026-03-15","E",4,"American Oksana Masters won four gold medals at the 2026 Winter Paralympics. She competes in skiing and what other sport?",
+ ["Biathlon","Figure skating","Hockey","Snowboarding"],"Biathlon mixes cross-country skiing with target shooting.","2026 Winter Paralympics"),
+("SPORT","2026-03-15","M",6,"Veronika Aigner tied for the most medals at the 2026 Winter Paralympics. Which country is she from?",
+ ["Austria","Norway","Canada","China"],"She won four golds and one silver in alpine skiing.","2026 Winter Paralympics"),
+("SPORT","2026-03-15","M",6,"At the 2026 Winter Paralympics, which South American country won its first-ever Winter Paralympic medal?",
+ ["Brazil","Argentina","Chile","Colombia"],"Latvia also won its first Winter Paralympic medal.","2026 Winter Paralympics"),
+("SPORT","2026-03-06","M",6,"Which new event made its debut at the 2026 Winter Paralympics?",
+ ["Mixed doubles wheelchair curling","Wheelchair figure skating","Sled hockey","Para snowboard cross"],"The Games had 79 events in six sports.","2026 Winter Paralympics"),
+("SPORT","2026-03-06","M",6,"The opening ceremony of the 2026 Winter Paralympics was held in an ancient Roman arena in which city?",
+ ["Verona","Rome","Milan","Venice"],"The ceremony was called \"Life in Motion.\"","2026 Winter Paralympics"),
+("SPORT","2026-03-15","E",4,"How many gold medals did Team USA win at the 2026 Winter Paralympics?",
+ ["13","3","30","1"],"Only China won more golds, with 15.","2026 Winter Paralympics"),
 ]
