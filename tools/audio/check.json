@@ -26,11 +26,21 @@
    "heard": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
    "text": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup? A: Pedri. B: Rodri. C: Lamine Yamal. D: Unai Simón."
   },
+  "3f5463ea": {
+   "wer": 0.467,
+   "heard": "Sports. Which Spanish player won the Golden Glove is the best goalkeeper of the 2026 World Cup?",
+   "text": "Sports. Which Spanish player won the Golden Glove as the best goalkeeper of the 2026 World Cup? A: Unai Simón. B: Kepa Arrizabalaga. C: Iker Casillas. D: David Raya."
+  },
+  "51a39cb3": {
+   "wer": 0.306,
+   "heard": "sports. Which Argentina star finished second in World Cup scoring with eight goals and won the silver ball? A. Lattaro Martinez B. Lionel Messi C. Julian Alvarez D. Angel Di Maria",
+   "text": "Sports. Which Argentina star finished second in World Cup scoring with eight goals and won the Silver Ball? A: Lautaro Martínez. B: Lionel Messi. C: Julián Álvarez. D: Ángel Di María."
+  },
   "5fff141c": {
    "wer": 0.229,
    "heard": "science, space, and medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A. 10,000 B. 1,000,000 C. 100 D. 1,000",
    "text": "Science, Space and Medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A: Ten thousand. B: One million. C: One hundred. D: One thousand."
   }
  },
- "checked": 584
+ "checked": 606
 }
