@@ -1,126 +1,36 @@
 {
  "limit": 0.2,
  "bad": {
-  "bb6a21f7": {
-   "wer": 0.667,
-   "heard": "What was Michigan State's highlight of the 2026 football season?",
-   "text": "Sports. What was Michigan State's highlight of the 2026 football season? A: Winning the Big Ten. B: Going undefeated. C: Beating Michigan 15–6. D: Winning the Rose Bowl."
-  },
   "194e3c88": {
    "wer": 0.25,
-   "heard": "worldwide government, who was sworn in as acting president of Venezuela after Nicolas Maduro was captured. A, Juan Guaido. B, Delsi Rodriguez. C, Maria Carina Machado. D, Diosdado Cabello.",
+   "heard": "worldwide government, who was sworn in as acting president of Venezuela after Nicolas Maduro was captured, A. Juan Guaido, B. Delci Rodriguez, C. Maria Carina Machado, D. Diosdado Cabello.",
    "text": "Worldwide Government. Who was sworn in as acting president of Venezuela after Nicolás Maduro was captured? A: Juan Guaidó. B: Delcy Rodríguez. C: María Corina Machado. D: Diosdado Cabello."
   },
-  "179b1e29": {
-   "wer": 0.333,
-   "heard": "American government. In January, President Trump announced the U.S. would leave how many international organizations?",
-   "text": "American Government. In January, President Trump announced the U.S. would leave how many international organizations? A: 6. B: 166. C: 66. D: 16."
-  },
-  "1ef9c5af": {
-   "wer": 0.405,
-   "heard": "In late January, a huge winter storm hit more than 30 states with snow and ice. What did news outlets call it?",
-   "text": "Disasters. In late January, a huge winter storm hit more than 30 states with snow and ice. What did news outlets call it? A: Winter Storm Fern. B: Winter Storm Elsa. C: Storm Kristin. D: Hurricane Isaias."
-  },
   "3f292514": {
-   "wer": 0.286,
-   "heard": "mystery. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind? A. For 30,000 years B. For two thirty years C. For thirty years D. For two three million years",
+   "wer": 0.229,
+   "heard": "MYSTERY Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind, A. for 30,000 years, B. for 230 years, C. for 230 years, D. for 230 million years.",
    "text": "Mystery. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind? A: 430,000 years. B: 4,300 years. C: 430 years. D: 43 million years."
   },
-  "2e73e252": {
-   "wer": 0.353,
-   "heard": "Sports. Which Spanish tennis star won the 2026 Australian Open to become the youngest man to win all four Grand Slam titles?",
-   "text": "Sports. Which Spanish tennis star won the 2026 Australian Open to become the youngest man to win all four Grand Slam titles? A: Jannik Sinner. B: Carlos Alcaraz. C: Rafael Nadal. D: Novak Djokovic."
-  },
-  "a6a8eb1e": {
-   "wer": 0.462,
-   "heard": "sports. Which American won the Olympic gold medal in women's figure skating in 2026?",
-   "text": "Sports. Which American won the Olympic gold medal in women's figure skating in 2026? A: Mikaela Shiffrin. B: Chloe Kim. C: Alysa Liu. D: Breezy Johnson."
-  },
-  "07e97440": {
-   "wer": 0.455,
-   "heard": "Entertainment. Which British singer won Best New Artist at the 2026 Grammys?",
-   "text": "Entertainment. Which British singer won Best New Artist at the 2026 Grammys? A: Adele. B: Dua Lipa. C: Olivia Dean. D: Raye."
-  },
-  "f372c615": {
-   "wer": 0.391,
-   "heard": "For the first time ever, the 2026 Winter Olympics lit how many Olympic cauldrons?",
-   "text": "Sports. For the first time ever, the 2026 Winter Olympics lit how many Olympic cauldrons? A: One. B: Four. C: Two. D: Ten."
-  },
-  "4167839d": {
-   "wer": 0.391,
-   "heard": "Norway set a Winter Olympics record in 2026 by winning how many gold medals?",
-   "text": "Sports. Norway set a Winter Olympics record in 2026 by winning how many gold medals? A: 8. B: 18. C: 28. D: 12."
-  },
-  "62d15fdf": {
-   "wer": 0.32,
-   "heard": "Sports Team USA set a record at the 2026 Winter Olympics by winning how many gold medals? A8 B20 C5 D12",
-   "text": "Sports. Team USA set a record at the 2026 Winter Olympics by winning how many gold medals? A: 8. B: 20. C: 5. D: 12."
-  },
   "e835cab8": {
-   "wer": 0.417,
-   "heard": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics, a record for one winter games?",
+   "wer": 0.222,
+   "heard": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics? A record for one winter games. A, Ilya Milenin. B, Johannes Hossflott-Clabo. C, Jordan Stoltz. D, Marco Odermott.",
    "text": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics, a record for one Winter Games? A: Ilia Malinin. B: Johannes Høsflot Klæbo. C: Jordan Stolz. D: Marco Odermatt."
   },
-  "f75c6029": {
-   "wer": 0.476,
-   "heard": "Which country won the most medals at the 2026 Winter Olympics?",
-   "text": "Sports. Which country won the most medals at the 2026 Winter Olympics? A: Norway. B: Canada. C: Germany. D: United States."
-  },
   "c7fad08e": {
-   "wer": 0.545,
-   "heard": "worldwide government, who became Iran's supreme leader in March 2026.",
+   "wer": 0.227,
+   "heard": "worldwide government, who became Iran's supreme leader in March 2026, A. Hassan Rouhani, B. Massoud Pazeshkian, C. Alilah Rouhani, D. Mujtaba Khamenei.",
    "text": "Worldwide Government. Who became Iran's Supreme Leader in March 2026? A: Hassan Rouhani. B: Masoud Pezeshkian. C: Ali Larijani. D: Mojtaba Khamenei."
-  },
-  "8945dd12": {
-   "wer": 0.409,
-   "heard": "How many gold medals did Team USA win at the 2026 Winter Paralympics?",
-   "text": "Sports. How many gold medals did Team USA win at the 2026 Winter Paralympics? A: 1. B: 30. C: 13. D: 3."
-  },
-  "c4374648": {
-   "wer": 0.448,
-   "heard": "Science, Space, and Medicine. Who was the commander of NASA's Artemis II mission around the moon?",
-   "text": "Science, Space and Medicine. Who was the commander of NASA's Artemis II mission around the Moon? A: Reid Wiseman. B: Mark Vande Hei. C: Scott Kelly. D: Sunita Williams."
-  },
-  "7f2ce9c3": {
-   "wer": 0.441,
-   "heard": "Entertainment. Which Pokemon game released in April focuses on Pokemon battles against other players? A. Pokemon Champions B. Pokemon Pokeopia C. Pokemon Go D. Pokemon Legends ZA",
-   "text": "Entertainment. Which Pokémon game, released in April, focuses on Pokémon battles against other players? A: Pokémon Champions. B: Pokémon Pokopia. C: Pokémon Go. D: Pokémon Legends: Z-A."
-  },
-  "cae6deb3": {
-   "wer": 0.462,
-   "heard": "A. America's Got Talent B. American Idol C. The Masked Singer D. The Voice",
-   "text": "Entertainment. Alexia Jayy won season 29 of which singing show in April? A: America's Got Talent. B: American Idol. C: The Masked Singer. D: The Voice."
-  },
-  "7ac6b9f1": {
-   "wer": 0.312,
-   "heard": "mystery. At the London Marathon in April, Sebastian Saab became the first person to finish an official marathon race in under how many hours? A1 B4 C2 D3",
-   "text": "Mystery. At the London Marathon in April, Sabastian Sawe became the first person to finish an official marathon race in under how many hours? A: One. B: Four. C: Two. D: Three."
-  },
-  "002552d8": {
-   "wer": 0.438,
-   "heard": "Sports. Which Oklahoma City Thunder guard won the NBA's Most Valuable Player award for the 2025-26 season?",
-   "text": "Sports. Which Oklahoma City Thunder guard won the NBA's Most Valuable Player award for the 2025–26 season? A: Victor Wembanyama. B: Shai Gilgeous-Alexander. C: Nikola Jokić. D: Jalen Brunson."
   },
   "36ae8fe9": {
    "wer": 0.389,
    "heard": "Which New York Knicks player tipped in the winning basket with 1.2 seconds left in Game 4 of the NBA Finals?",
    "text": "Sports. Which New York Knicks player tipped in the winning basket with 1.2 seconds left in Game 4 of the NBA Finals? A: Karl-Anthony Towns. B: Jalen Brunson. C: Josh Hart. D: OG Anunoby."
   },
-  "4a29f7b3": {
-   "wer": 0.419,
-   "heard": "Sports. Who was named MVP of the 2026 NBA Finals after scoring 45 points in the last game?",
-   "text": "Sports. Who was named MVP of the 2026 NBA Finals after scoring 45 points in the last game? A: OG Anunoby. B: Jalen Brunson. C: Victor Wembanyama. D: Karl-Anthony Towns."
-  },
-  "4d4377c4": {
-   "wer": 0.353,
-   "heard": "Besides strong winds high in the sky, what kind of dust blowing across the Atlantic helped keep the 2026 hurricane season quiet?",
-   "text": "Disasters. Besides strong winds high in the sky, what kind of dust blowing across the Atlantic helped keep the 2026 hurricane season quiet? A: Pollen. B: Moon dust. C: Volcanic ash. D: Saharan dust."
-  },
   "3960e2be": {
-   "wer": 0.429,
-   "heard": "Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
+   "wer": 0.393,
+   "heard": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
    "text": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup? A: Pedri. B: Rodri. C: Lamine Yamal. D: Unai Simón."
   }
  },
- "checked": 436
+ "checked": 24
 }

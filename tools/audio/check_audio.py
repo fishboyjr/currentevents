@@ -21,6 +21,7 @@ def words(t):
     t = re.sub(r"\b(\d{1,2})(st|nd|rd|th)\b", lambda m: ORD[int(m.group(1))] if int(m.group(1)) < len(ORD) else m.group(0), t)
     t = t.replace("twenty-", "twenty ").replace("thirty-", "thirty ").replace("u.s.", "u s")
     t = t.replace("%", " percent ")
+    t = re.sub(r"\b([abcd])(\d)", r"\1 \2", t)  # Whisper writes "A: 8." as "A8"
     ws = re.findall(r"[a-z0-9']+", t)
     out = []
     for w in ws:
@@ -60,7 +61,8 @@ def main():
         if name in cache: heard = cache[name]
         else:
             a, _ = librosa.load(f, sr=16000, mono=True)
-            heard = cache[name] = asr(a.astype(np.float32), chunk_length_s=30)["text"].strip()
+            # long-form mode: chunked mode often stopped before the A-D choices
+            heard = cache[name] = asr(a.astype(np.float32), return_timestamps=True)["text"].strip()
             json.dump(cache, open(cpath, "w"), ensure_ascii=False)
         e = wer(speech_text(text), heard)
         report[iid] = {"wer": round(e, 3), "heard": heard, "text": text}
