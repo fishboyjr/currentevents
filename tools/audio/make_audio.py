@@ -53,6 +53,8 @@ MONTHS = "January|February|March|April|May|June|July|August|September|October|No
 SAY = {
     "A: 430,000 years. B: 4,300 years. C: 430 years. D: 43 million years.":
     "A: four hundred thirty thousand years. B: four thousand three hundred years. C: four hundred thirty years. D: forty-three million years.",
+    # The voice read this one as "Artemis the second"; NASA says "Artemis two".
+    "flew around the Moon on Artemis II.": "flew around the Moon on Artemis two.",
 }
 
 

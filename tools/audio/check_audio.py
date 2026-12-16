@@ -103,8 +103,10 @@ def main():
             # long-form mode: chunked mode often stopped before the A-D choices
             heard = cache[name] = asr(a.astype(np.float32), return_timestamps=True)["text"].strip()
             json.dump(cache, open(cpath, "w"), ensure_ascii=False)
-        e = wer(speech_text(text), heard)
-        nums = numbers(speech_text(text)) == numbers(heard)
+        # Compare with the text as written and as spoken (numbers in words), and keep the closer match:
+        # Whisper writes "one hundred fiftieth" as "150th".
+        e = min(wer(speech_text(text), heard), wer(text, heard))
+        nums = numbers(heard) in (numbers(speech_text(text)), numbers(text))
         report[iid] = {"wer": round(e, 3), "numbers_match": nums, "heard": heard, "text": text}
         seen[f] = iid
         if e > limit or not nums:
