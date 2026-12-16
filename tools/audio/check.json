@@ -1,5 +1,78 @@
 {
  "limit": 0.2,
- "bad": {},
- "checked": 2
+ "bad": {
+  "194e3c88": {
+   "wer": 0.25,
+   "numbers_match": true,
+   "heard": "worldwide government, who was sworn in as acting president of Venezuela after Nicolas Maduro was captured, A. Juan Guaido, B. Delci Rodriguez, C. Maria Carina Machado, D. Diosdado Cabello.",
+   "text": "Worldwide Government. Who was sworn in as acting president of Venezuela after Nicolás Maduro was captured? A: Juan Guaidó. B: Delcy Rodríguez. C: María Corina Machado. D: Diosdado Cabello."
+  },
+  "e835cab8": {
+   "wer": 0.222,
+   "numbers_match": true,
+   "heard": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics? A record for one winter games. A, Ilya Milenin. B, Johannes Hossflott-Clabo. C, Jordan Stoltz. D, Marco Odermott.",
+   "text": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics, a record for one Winter Games? A: Ilia Malinin. B: Johannes Høsflot Klæbo. C: Jordan Stolz. D: Marco Odermatt."
+  },
+  "c7fad08e": {
+   "wer": 0.227,
+   "numbers_match": true,
+   "heard": "worldwide government, who became Iran's supreme leader in March 2026, A. Hassan Rouhani, B. Massoud Pazeshkian, C. Alilah Rouhani, D. Mujtaba Khamenei.",
+   "text": "Worldwide Government. Who became Iran's Supreme Leader in March 2026? A: Hassan Rouhani. B: Masoud Pezeshkian. C: Ali Larijani. D: Mojtaba Khamenei."
+  },
+  "c61db65d": {
+   "wer": 0.067,
+   "numbers_match": false,
+   "heard": "Worldwide Government. Louise Arbor, a former Supreme Court Justice, was named two which job in Canada. A, Premier of Quebec. B, Governor General. C, Prime Minister. D, Mayor of Toronto.",
+   "text": "Worldwide Government. Louise Arbour, a former Supreme Court justice, was named to which job in Canada? A: Premier of Quebec. B: Governor General. C: Prime Minister. D: Mayor of Toronto."
+  },
+  "4e8dcce8": {
+   "wer": 0.038,
+   "numbers_match": false,
+   "heard": "science, space, and medicine. NASA's Artemis 2 mission in April 2026 sent four astronauts around what? A. The Sun. B. Saturn. C. Mars. D. The Moon.",
+   "text": "Science, Space and Medicine. NASA's Artemis II mission in April 2026 sent four astronauts around what? A: The Sun. B: Saturn. C: Mars. D: The Moon."
+  },
+  "6f7f86e0": {
+   "wer": 0.05,
+   "numbers_match": false,
+   "heard": "mystery. In May, the Pentagon released one secret documents about what? A. Dinosaurs B. Pirate Treasure C. UFOs D. Bigfoot",
+   "text": "Mystery. In May, the Pentagon released once-secret documents about what? A: Dinosaurs. B: Pirate treasure. C: UFOs. D: Bigfoot."
+  },
+  "3960e2be": {
+   "wer": 0.393,
+   "numbers_match": true,
+   "heard": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
+   "text": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup? A: Pedri. B: Rodri. C: Lamine Yamal. D: Unai Simón."
+  },
+  "3f5463ea": {
+   "wer": 0.467,
+   "numbers_match": true,
+   "heard": "Sports. Which Spanish player won the Golden Glove is the best goalkeeper of the 2026 World Cup?",
+   "text": "Sports. Which Spanish player won the Golden Glove as the best goalkeeper of the 2026 World Cup? A: Unai Simón. B: Kepa Arrizabalaga. C: Iker Casillas. D: David Raya."
+  },
+  "51a39cb3": {
+   "wer": 0.306,
+   "numbers_match": true,
+   "heard": "sports. Which Argentina star finished second in World Cup scoring with eight goals and won the silver ball? A. Lattaro Martinez B. Lionel Messi C. Julian Alvarez D. Angel Di Maria",
+   "text": "Sports. Which Argentina star finished second in World Cup scoring with eight goals and won the Silver Ball? A: Lautaro Martínez. B: Lionel Messi. C: Julián Álvarez. D: Ángel Di María."
+  },
+  "bc4fb57a": {
+   "wer": 0.03,
+   "numbers_match": false,
+   "heard": "Entertainment. In October, a re-release made which movie the highest-grossing film of all time again? Passing Avatar? A. Titanic B. Star Wars The Force Awakens C. Avengers Endgame D. Frozen 2",
+   "text": "Entertainment. In October, a re-release made which movie the highest-grossing film of all time again, passing Avatar? A: Titanic. B: Star Wars: The Force Awakens. C: Avengers: Endgame. D: Frozen II."
+  },
+  "95a2a2bb": {
+   "wer": 0.031,
+   "numbers_match": false,
+   "heard": "Entertainment. Which long-awaited video game, released November 19th, became the biggest entertainment launch in history? A. Minecraft 2 B. Fortnite Chapter 7 C. Halo Infinite 2 D. Grand Theft Auto 6",
+   "text": "Entertainment. Which long-awaited video game, released November 19, became the biggest entertainment launch in history? A: Minecraft 2. B: Fortnite Chapter 7. C: Halo Infinite 2. D: Grand Theft Auto VI."
+  },
+  "5fff141c": {
+   "wer": 0.229,
+   "numbers_match": true,
+   "heard": "science, space, and medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A. 10,000 B. 1,000,000 C. 100 D. 1,000",
+   "text": "Science, Space and Medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A: Ten thousand. B: One million. C: One hundred. D: One thousand."
+  }
+ },
+ "checked": 822
 }
