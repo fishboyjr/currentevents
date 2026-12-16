@@ -1,45 +1,233 @@
 {
  "limit": 0.2,
  "bad": {
+  "f573923b": {
+   "wer": 0.04,
+   "numbers_match": false,
+   "heard": "Sports. In 2026, which baseball league celebrated its 50th birthday? A, the American League. B, the Negro Leagues. C, the National League. D, Little League.",
+   "text": "Sports. In 2026, which baseball league celebrated its 150th birthday? A: The American League. B: The Negro Leagues. C: The National League. D: Little League."
+  },
+  "906841d1": {
+   "wer": 0.074,
+   "numbers_match": false,
+   "heard": "American government. Zoran Mamdani became the first Muslim mayor of which city on January 3, 2026. A. Chicago. B. New York City. C. Detroit. D. Los Angeles.",
+   "text": "American Government. Zohran Mamdani became the first Muslim mayor of which city on January 1, 2026? A: Chicago. B: New York City. C: Detroit. D: Los Angeles."
+  },
   "194e3c88": {
    "wer": 0.25,
+   "numbers_match": true,
    "heard": "worldwide government, who was sworn in as acting president of Venezuela after Nicolas Maduro was captured, A. Juan Guaido, B. Delci Rodriguez, C. Maria Carina Machado, D. Diosdado Cabello.",
    "text": "Worldwide Government. Who was sworn in as acting president of Venezuela after Nicolás Maduro was captured? A: Juan Guaidó. B: Delcy Rodríguez. C: María Corina Machado. D: Diosdado Cabello."
   },
+  "179b1e29": {
+   "wer": 0.167,
+   "numbers_match": false,
+   "heard": "American government. In January, President Trump announced the U.S. would leave how many international organizations? A. 6. B. 1-6. C. 66. D. 1-6.",
+   "text": "American Government. In January, President Trump announced the U.S. would leave how many international organizations? A: 6. B: 166. C: 66. D: 16."
+  },
   "3f292514": {
    "wer": 0.295,
+   "numbers_match": false,
    "heard": "MYSTERY. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind, A. 430,000 years, B. 4,300 years, C. 430 years, D. 43 million years.",
    "text": "Mystery. Wooden tools found in Greece were reported in January to be about how old, making them the oldest of their kind? A: 430,000 years. B: 4,300 years. C: 430 years. D: 43 million years."
   },
+  "333e20e8": {
+   "wer": 0.071,
+   "numbers_match": false,
+   "heard": "sports. In February, LeBron James became the oldest NBA player ever to get a triple-double. How old was he? A, 45, B, 38, C, 35.",
+   "text": "Sports. In February, LeBron James became the oldest NBA player ever to get a triple-double. How old was he? A: 45. B: 38. C: 35. D: 41."
+  },
+  "4167839d": {
+   "wer": 0.087,
+   "numbers_match": false,
+   "heard": "Sports. Norway set a Winter Olympics record in 2026 by winning how many gold medals? A. 8. B. 1. 8. C. 28. D. 12.",
+   "text": "Sports. Norway set a Winter Olympics record in 2026 by winning how many gold medals? A: 8. B: 18. C: 28. D: 12."
+  },
   "e835cab8": {
    "wer": 0.222,
+   "numbers_match": true,
    "heard": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics? A record for one winter games. A, Ilya Milenin. B, Johannes Hossflott-Clabo. C, Jordan Stoltz. D, Marco Odermott.",
    "text": "Sports. Which Norwegian cross-country skier won six gold medals at the 2026 Winter Olympics, a record for one Winter Games? A: Ilia Malinin. B: Johannes Høsflot Klæbo. C: Jordan Stolz. D: Marco Odermatt."
   },
+  "5c7ba2ce": {
+   "wer": 0.042,
+   "numbers_match": false,
+   "heard": "disasters. Tornadoes are rated on the EF scale, which number means the strongest kind of tornado? A, EF1, B, EF5, C, EF2, D, EF2.",
+   "text": "Disasters. Tornadoes are rated on the EF scale. Which number means the strongest kind of tornado? A: EF1. B: EF5. C: EF0. D: EF2."
+  },
+  "8aad1c75": {
+   "wer": 0.103,
+   "numbers_match": false,
+   "heard": "Entertainment. Which Nickelodeon cartoon about a boy with ten sisters aired its 2000th episode in 2026? A. The Loud House B. Spongebob Squarepants C. The Fairly Odd Parents D. Rugrats",
+   "text": "Entertainment. Which Nickelodeon cartoon about a boy with ten sisters aired its 200th episode in 2026? A: The Loud House. B: SpongeBob SquarePants. C: The Fairly OddParents. D: Rugrats."
+  },
   "c7fad08e": {
    "wer": 0.227,
+   "numbers_match": true,
    "heard": "worldwide government, who became Iran's supreme leader in March 2026, A. Hassan Rouhani, B. Massoud Pazeshkian, C. Alilah Rouhani, D. Mujtaba Khamenei.",
    "text": "Worldwide Government. Who became Iran's Supreme Leader in March 2026? A: Hassan Rouhani. B: Masoud Pezeshkian. C: Ali Larijani. D: Mojtaba Khamenei."
   },
+  "8945dd12": {
+   "wer": 0.045,
+   "numbers_match": false,
+   "heard": "Sports. How many gold medals did Team USA win at the 2026 Winter Paralympics? A-1, B-30, C-13, D-30.",
+   "text": "Sports. How many gold medals did Team USA win at the 2026 Winter Paralympics? A: 1. B: 30. C: 13. D: 3."
+  },
+  "c61db65d": {
+   "wer": 0.067,
+   "numbers_match": false,
+   "heard": "Worldwide Government. Louise Arbor, a former Supreme Court Justice, was named two which job in Canada. A, Premier of Quebec. B, Governor General. C, Prime Minister. D, Mayor of Toronto.",
+   "text": "Worldwide Government. Louise Arbour, a former Supreme Court justice, was named to which job in Canada? A: Premier of Quebec. B: Governor General. C: Prime Minister. D: Mayor of Toronto."
+  },
+  "4e8dcce8": {
+   "wer": 0.038,
+   "numbers_match": false,
+   "heard": "Science, Space, and Medicine. NASA's Artemis 2 mission in April 2026 sent four astronauts around what? A. The Sun. B. Saturn. C. Mars. D. The Moon.",
+   "text": "Science, Space and Medicine. NASA's Artemis II mission in April 2026 sent four astronauts around what? A: The Sun. B: Saturn. C: Mars. D: The Moon."
+  },
+  "6f7f86e0": {
+   "wer": 0.05,
+   "numbers_match": false,
+   "heard": "mystery. In May, the Pentagon released one secret documents about what? A. Dinosaurs B. Pirate Treasure C. UFOs D. Bigfoot",
+   "text": "Mystery. In May, the Pentagon released once-secret documents about what? A: Dinosaurs. B: Pirate treasure. C: UFOs. D: Bigfoot."
+  },
+  "1562f50e": {
+   "wer": 0.04,
+   "numbers_match": false,
+   "heard": "disasters. In June, the strongest earthquake there since 1976 magnitude 7 joint struck which island country? A. Japan B. Philippines C. New Zealand D. Iceland",
+   "text": "Disasters. In June, the strongest earthquake there since 1976 (magnitude 7.8) struck which island country? A: Japan. B: Philippines. C: New Zealand. D: Iceland."
+  },
+  "957c4154": {
+   "wer": 0.091,
+   "numbers_match": false,
+   "heard": "Sports. In June, Canada won its first-ever men's World Cup game, beating Qatar 6-8-0. Who scored three goals? A. Christian Polisic B. Lionel Messi C. Alfonso Davies D. Jonathan David",
+   "text": "Sports. In June, Canada won its first-ever men's World Cup game, beating Qatar 6–0. Who scored three goals? A: Christian Pulisic. B: Lionel Messi. C: Alphonso Davies. D: Jonathan David."
+  },
+  "f2805300": {
+   "wer": 0.0,
+   "numbers_match": false,
+   "heard": "entertainment. With Minions and Monsters, which movie series became the first animated series to earn more than six billion? A. Shrek. B. Despicable Me. C. Toy Story. D. Frozen.",
+   "text": "Entertainment. With Minions and Monsters, which movie series became the first animated series to earn more than $6 billion? A: Shrek. B: Despicable Me. C: Toy Story. D: Frozen."
+  },
+  "87092134": {
+   "wer": 0.12,
+   "numbers_match": false,
+   "heard": "American Government. On July 4, 2026, the United States celebrated which birthday of the Declaration of Independence? A. 300th, B. 2000th, C. 2000th, D. 400th.",
+   "text": "American Government. On July 4, 2026, the United States celebrated which birthday of the Declaration of Independence? A: 300th. B: 200th. C: 250th. D: 100th."
+  },
   "3960e2be": {
    "wer": 0.393,
+   "numbers_match": true,
    "heard": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup?",
    "text": "Sports. Which Spanish captain won the Golden Ball as the best player of the 2026 World Cup? A: Pedri. B: Rodri. C: Lamine Yamal. D: Unai Simón."
   },
   "3f5463ea": {
    "wer": 0.467,
+   "numbers_match": true,
    "heard": "Sports. Which Spanish player won the Golden Glove is the best goalkeeper of the 2026 World Cup?",
    "text": "Sports. Which Spanish player won the Golden Glove as the best goalkeeper of the 2026 World Cup? A: Unai Simón. B: Kepa Arrizabalaga. C: Iker Casillas. D: David Raya."
   },
   "51a39cb3": {
    "wer": 0.306,
+   "numbers_match": true,
    "heard": "sports. Which Argentina star finished second in World Cup scoring with eight goals and won the silver ball? A. Lattaro Martinez B. Lionel Messi C. Julian Alvarez D. Angel Di Maria",
    "text": "Sports. Which Argentina star finished second in World Cup scoring with eight goals and won the Silver Ball? A: Lautaro Martínez. B: Lionel Messi. C: Julián Álvarez. D: Ángel Di María."
   },
+  "f7467a17": {
+   "wer": 0.03,
+   "numbers_match": false,
+   "heard": "American Government. In 2026, Colorado celebrated its 50th birthday as a state. What is Colorado's nickname? A. The Golden State. B. The Centennial State. C. The Lone Star State. D. The Sunshine State.",
+   "text": "American Government. In 2026, Colorado celebrated its 150th birthday as a state. What is Colorado's nickname? A: The Golden State. B: The Centennial State. C: The Lone Star State. D: The Sunshine State."
+  },
+  "2ea81db4": {
+   "wer": 0.038,
+   "numbers_match": false,
+   "heard": "disasters. In August, a magnitude 7-4 earthquake struck which South American country, injuring more than 4,600 people, A. Paraguay, B. Ecuador, C. Uruguay, D. Columbia.",
+   "text": "Disasters. In August, a magnitude 7.4 earthquake struck which South American country, injuring more than 4,600 people? A: Paraguay. B: Ecuador. C: Uruguay. D: Colombia."
+  },
+  "935ce355": {
+   "wer": 0.029,
+   "numbers_match": false,
+   "heard": "Science, Space, and Medicine. Astronomers found S31, the closest star yet seen orbiting what at the center of our galaxy. A, the sun. B, a giant black hole. C, a comet. D, a dwarf planet.",
+   "text": "Science, Space and Medicine. Astronomers found S301, the closest star yet seen orbiting what at the center of our galaxy? A: The Sun. B: A giant black hole. C: A comet. D: A dwarf planet."
+  },
+  "c4b020f3": {
+   "wer": 0.083,
+   "numbers_match": false,
+   "heard": "science, space, and medicine. Researchers reported that a kidney from what kind of animal worked inside a living person for two seventy-one days, A, a cow, B, a sheep, C, a chimpanzee, D, a genetically modified pig.",
+   "text": "Science, Space and Medicine. Researchers reported that a kidney from what kind of animal worked inside a living person for 271 days? A: A cow. B: A sheep. C: A chimpanzee. D: A genetically modified pig."
+  },
+  "bc4fb57a": {
+   "wer": 0.03,
+   "numbers_match": false,
+   "heard": "Entertainment. In October, a re-release made which movie the highest-grossing film of all time again? Passing Avatar? A. Titanic B. Star Wars The Force Awakens C. Avengers Endgame D. Frozen 2",
+   "text": "Entertainment. In October, a re-release made which movie the highest-grossing film of all time again, passing Avatar? A: Titanic. B: Star Wars: The Force Awakens. C: Avengers: Endgame. D: Frozen II."
+  },
+  "b2bef863": {
+   "wer": 0.074,
+   "numbers_match": false,
+   "heard": "business and technology. In October, Paramount Skydance finished buying Witch Giant Entertainment Company for about $1110 billion. A. Sony. B. Netflix. C. Warner Bros. Discovery. D. Disney.",
+   "text": "Business and Technology. In October, Paramount Skydance finished buying which giant entertainment company for about $110 billion? A: Sony. B: Netflix. C: Warner Bros. Discovery. D: Disney."
+  },
+  "f598bfe1": {
+   "wer": 0.026,
+   "numbers_match": false,
+   "heard": "Obituaries. Actress Eva Marie Saint died in October at age 1002. What record did she hold? A, oldest living Academy Award winner. B, first woman to direct a movie. C, most Emmy Awards ever. D, youngest Oscar winner.",
+   "text": "Obituaries. Actress Eva Marie Saint died in October at age 102. What record did she hold? A: Oldest living Academy Award winner. B: First woman to direct a movie. C: Most Emmy Awards ever. D: Youngest Oscar winner."
+  },
+  "0b537c3a": {
+   "wer": 0.091,
+   "numbers_match": false,
+   "heard": "Science, Space, and Medicine Scientists reported possible fossilized red blood cells in the all-in-15 million-year-old bones of a dinosaur found in which country. A. Canada B. China C. Brazil D. Egypt",
+   "text": "Science, Space and Medicine. Scientists reported possible fossilized red blood cells in the 115-million-year-old bones of a dinosaur found in which country? A: Canada. B: China. C: Brazil. D: Egypt."
+  },
+  "ef524d7a": {
+   "wer": 0.043,
+   "numbers_match": false,
+   "heard": "Science, Space, and Medicine A study in November said that dried-out tardigrades could survive on Mars for more than a thousand years if shaded from sunlight. What are tardigrades? A. Bacteria B. Small robots C. A kind of moss D. Tiny animals also called water bears",
+   "text": "Science, Space and Medicine. A study in November said that dried-out tardigrades could survive on Mars for more than 1,000 years if shaded from sunlight. What are tardigrades? A: Bacteria. B: Small robots. C: A kind of moss. D: Tiny animals also called water bears."
+  },
+  "95a2a2bb": {
+   "wer": 0.031,
+   "numbers_match": false,
+   "heard": "Entertainment. Which long-awaited video game released November 19th became the biggest entertainment launch in history? A. Minecraft 2. B. Fortnite Chapter 7. C. Halo Infinite 2. D. Grand Theft Auto 6.",
+   "text": "Entertainment. Which long-awaited video game, released November 19, became the biggest entertainment launch in history? A: Minecraft 2. B: Fortnite Chapter 7. C: Halo Infinite 2. D: Grand Theft Auto VI."
+  },
+  "8d029081": {
+   "wer": 0.077,
+   "numbers_match": false,
+   "heard": "science, space, and medicine. In November, a math expert used artificial intelligence to help prove the Riemann hypothesis. How long had people been trying to prove it? A, one time seven years. B, 50 years. C, 1,000 years. D, 10 years.",
+   "text": "Science, Space and Medicine. In November, a math expert used artificial intelligence to help prove the Riemann hypothesis. How long had people been trying to prove it? A: 167 years. B: 50 years. C: 1,000 years. D: 10 years."
+  },
+  "bd1fd336": {
+   "wer": 0.043,
+   "numbers_match": false,
+   "heard": "American Government After the 2026 elections, Democrats had their largest House majority since which year? A. 1932 B. 2018 C. 1990 D. 2008",
+   "text": "American Government. After the 2026 elections, Democrats had their largest House majority since which year? A: 1932. B: 2018. C: 1992. D: 2008."
+  },
   "5fff141c": {
    "wer": 0.229,
+   "numbers_match": true,
    "heard": "science, space, and medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A. 10,000 B. 1,000,000 C. 100 D. 1,000",
    "text": "Science, Space and Medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A: Ten thousand. B: One million. C: One hundred. D: One thousand."
+  },
+  "2468dac3": {
+   "wer": 0.033,
+   "numbers_match": false,
+   "heard": "disasters. In November, a magnitude 7-4 earthquake near the Aleutian Islands caused a tsunami warning. The islands belonged to which state? A. Alaska. B. Hawaii. C. California. D. Washington.",
+   "text": "Disasters. In November, a magnitude 7.4 earthquake near the Aleutian Islands caused a tsunami warning. The islands belong to which state? A: Alaska. B: Hawaii. C: California. D: Washington."
+  },
+  "42db3a3a": {
+   "wer": 0.038,
+   "numbers_match": false,
+   "heard": "Entertainment, which ABC comedy about a Philadelphia school aired its hundredth episode in December. A. The Wonder Years. B. Bluey. C. Abbott Elementary. D. Young Sheldon.",
+   "text": "Entertainment. Which ABC comedy about a Philadelphia school aired its 100th episode in December? A: The Wonder Years. B: Bluey. C: Abbott Elementary. D: Young Sheldon."
+  },
+  "10aaa162": {
+   "wer": 0.062,
+   "numbers_match": false,
+   "heard": "Obituaries Ethel Caterham died in December at age 1-7. What title did she hold? A. Longest serving queen B. Oldest Olympic athlete C. World's oldest living person D. First woman in space",
+   "text": "Obituaries. Ethel Caterham died in December at age 117. What title did she hold? A: Longest-serving queen. B: Oldest Olympic athlete. C: World's oldest living person. D: First woman in space."
   }
  },
  "checked": 822

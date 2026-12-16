@@ -7,7 +7,7 @@ Files are named by a hash of the spoken text, so changing a question's text make
 recording and old ones are never used by mistake. Already-made files are skipped, so the
 script can be stopped and started again.
 
-Needs: pip install chatterbox-tts   (and ffmpeg)
+Needs: pip install chatterbox-tts num2words   (and ffmpeg)
 Run:   python3 tools/audio/make_audio.py            then  python3 tools/audio/make_manifest.py
 """
 import hashlib, json, os, re, subprocess, sys, tempfile, time
@@ -20,6 +20,9 @@ GREETING = "Hi, reporter! This is how I will read each question. Listen closely!
 L = "ABCD"
 
 
+SPELL_TEXTS = set()   # texts of the questions listed in spell.txt: their numbers are read as words
+
+
 def load_items():
     """Every question in js/data/questions.js, with the same ids and words the app uses (Engine.sayText)."""
     src = open(os.path.join(ROOT, "js", "data", "questions.js"), encoding="utf-8").read()
@@ -27,6 +30,9 @@ def load_items():
     items = [("greeting", GREETING)]
     for q in data["QUESTIONS"]:
         items.append((q["id"], say_text(q, data["CATS"])))
+    sp = os.path.join(ROOT, "tools", "audio", "spell.txt")
+    ids = set(l.split()[0] for l in open(sp) if l.strip() and not l.startswith("#")) if os.path.exists(sp) else set()
+    SPELL_TEXTS.update(t for i, t in items if i in ids)
     return items
 
 
@@ -50,14 +56,34 @@ SAY = {
 }
 
 
+def spell_numbers(t):
+    """Write the numbers out in words ("150" -> "one hundred fifty"). The voice misreads some
+    numbers written as digits, for example "200th" as "two thousandth"."""
+    from num2words import num2words
+    def w(n, **kw): return num2words(n, **kw).replace(" and ", " ").replace(",", "")
+    def money(m):
+        n = m.group(1).replace(",", ""); big = m.group(2) or ""
+        return w(float(n) if "." in n else int(n)) + big + " dollars"
+    N = r"\d{1,3}(?:,\d{3})+|\d+"                     # 1,500 or 1500, but not the comma in "July 4, 2026"
+    t = re.sub(r"([A-Za-z])(\d)", r"\1 \2", t)        # "EF5" -> "EF 5"
+    t = re.sub(r"\b(" + MONTHS + r") (\d{1,2})\b", lambda m: m.group(1) + " " + w(int(m.group(2)), to="ordinal"), t)
+    t = re.sub(r"\$(" + N + r"(?:\.\d+)?)( (?:million|billion|trillion))?", money, t)
+    t = re.sub(r"(" + N + r")(st|nd|rd|th)\b", lambda m: w(int(m.group(1).replace(",", "")), to="ordinal"), t)
+    t = re.sub(r"(\d+\.\d+)", lambda m: w(float(m.group(1))), t)
+    t = re.sub(r"\b(1[89]\d\d|20\d\d)\b(?!,\d)", lambda m: w(int(m.group(1)), to="year"), t)
+    t = re.sub(N, lambda m: w(int(m.group(0).replace(",", ""))), t)
+    return t.replace("%", " percent")
+
+
 def speech_text(t):
     """Small fixes so the reader says things the way a person would."""
+    spell = t in SPELL_TEXTS
     for k, v in SAY.items(): t = t.replace(k, v)
     t = t.replace("U.S.", "U S").replace("°F", " degrees Fahrenheit").replace("°C", " degrees Celsius")
     t = re.sub(r"(?<=\d)–(?=\d)", " to ", t).replace("–", " ")
     # "January 1" can come out sounding like another number; read dates as "January first".
     t = re.sub(r"\b(" + MONTHS + r") (\d{1,2})\b(?!,? ?\d{3})", lambda m: m.group(1) + " " + ORD[int(m.group(2))] if int(m.group(2)) <= 31 else m.group(0), t)
-    return t
+    return spell_numbers(t) if spell else t
 
 
 def file_for(text):
