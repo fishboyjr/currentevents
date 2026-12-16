@@ -79,6 +79,8 @@ def speech_text(t):
     """Small fixes so the reader says things the way a person would."""
     spell = t in SPELL_TEXTS
     for k, v in SAY.items(): t = t.replace(k, v)
+    t = re.sub(r"\bEF(?=\d)", "E F ", t)           # tornado ratings: "EF5" is said "E F five"
+    t = re.sub(r"\bEF\b", "E F", t)
     t = t.replace("U.S.", "U S").replace("°F", " degrees Fahrenheit").replace("°C", " degrees Celsius")
     t = re.sub(r"(?<=\d)–(?=\d)", " to ", t).replace("–", " ")
     # "January 1" can come out sounding like another number; read dates as "January first".
