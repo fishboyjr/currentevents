@@ -26,6 +26,11 @@ def url(s):
 def qid(q):
     return hashlib.sha1(q[4].encode()).hexdigest()[:8]
 
+# Questions whose choices are shown in a set order (for example, numbers from smallest to largest).
+# The right answer's letter comes from that order; the letter count isn't changed, so the
+# letters of the other questions stay as they were.
+ORDER = {"5fff141c": ["One hundred", "One thousand", "Ten thousand", "One million"]}
+
 out, ids, counts = [], set(), [0, 0, 0, 0]
 for q in Q:
     cat, date, lv, pts, text, choices, fact, src = q
@@ -39,6 +44,9 @@ for q in Q:
     a = options[h % len(options)]; counts[a] += 1
     wrong = sorted(choices[1:], key=lambda c: hashlib.sha1((text + c).encode()).hexdigest())
     ch = wrong[:a] + [choices[0]] + wrong[a:]
+    if i in ORDER:
+        assert sorted(ORDER[i]) == sorted(choices), text
+        ch = ORDER[i]; a = ch.index(choices[0])
     srcs = src if isinstance(src, list) else [src]
     out.append({"id": i, "cat": cat, "date": date, "lv": lv, "pts": pts, "q": text, "c": ch, "a": a,
                 "fact": fact, "src": [url(s) for s in srcs]})

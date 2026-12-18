@@ -31,12 +31,6 @@
    "heard": "science, space, and medicine. NASA's Artemis 2 mission in April 2026 sent four astronauts around what? A. The Sun. B. Saturn. C. Mars. D. The Moon.",
    "text": "Science, Space and Medicine. NASA's Artemis II mission in April 2026 sent four astronauts around what? A: The Sun. B: Saturn. C: Mars. D: The Moon."
   },
-  "6f7f86e0": {
-   "wer": 0.05,
-   "numbers_match": false,
-   "heard": "mystery. In May, the Pentagon released one secret documents about what? A. Dinosaurs B. Pirate Treasure C. UFOs D. Bigfoot",
-   "text": "Mystery. In May, the Pentagon released once-secret documents about what? A: Dinosaurs. B: Pirate treasure. C: UFOs. D: Bigfoot."
-  },
   "3960e2be": {
    "wer": 0.393,
    "numbers_match": true,
@@ -70,8 +64,8 @@
   "5fff141c": {
    "wer": 0.229,
    "numbers_match": true,
-   "heard": "science, space, and medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A. 10,000 B. 1,000,000 C. 100 D. 1,000",
-   "text": "Science, Space and Medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A: Ten thousand. B: One million. C: One hundred. D: One thousand."
+   "heard": "science, space, and medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space. A, 100, B, 1000, C, 10,000, D, 1,000,000.",
+   "text": "Science, Space and Medicine. In November, the FCC allowed SpaceX to launch up to how many solar-powered satellites for computing in space? A: One hundred. B: One thousand. C: Ten thousand. D: One million."
   }
  },
  "checked": 822

@@ -55,6 +55,8 @@ SAY = {
     "A: four hundred thirty thousand years. B: four thousand three hundred years. C: four hundred thirty years. D: forty-three million years.",
     # The voice read this one as "Artemis the second"; NASA says "Artemis two".
     "flew around the Moon on Artemis II.": "flew around the Moon on Artemis two.",
+    # A short pause after "once", so it isn't heard as "one secret".
+    "released once-secret documents": "released once, secret documents",
 }
 
 
