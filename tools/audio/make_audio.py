@@ -60,6 +60,14 @@ SAY = {
 }
 
 
+ROMAN = {
+    "Super Bowl LX": "Super Bowl sixty", "Super Bowl LXI": "Super Bowl sixty-one",
+    "Leo XIV": "Leo the fourteenth", "Haakon VIII": "Haakon the eighth",
+    "Charles III": "Charles the third", "Felipe VI": "Felipe the sixth", "Harald V": "Harald the fifth",
+    "World War II": "World War two", "Division II": "Division two",
+}
+
+
 def spell_numbers(t):
     """Write the numbers out in words ("150" -> "one hundred fifty"). The voice misreads some
     numbers written as digits, for example "200th" as "two thousandth"."""
@@ -83,6 +91,8 @@ def speech_text(t):
     """Small fixes so the reader says things the way a person would."""
     spell = t in SPELL_TEXTS
     for k, v in SAY.items(): t = t.replace(k, v)
+    # Roman numerals the voice would spell out as letters ("Super Bowl L X").
+    for k, v in ROMAN.items(): t = re.sub(r"\b" + k + r"\b", v, t)
     t = re.sub(r"\bEF(?=\d)", "E F ", t)           # tornado ratings: "EF5" is said "E F five"
     t = re.sub(r"\bEF\b", "E F", t)
     t = t.replace("U.S.", "U S").replace("°F", " degrees Fahrenheit").replace("°C", " degrees Celsius")
